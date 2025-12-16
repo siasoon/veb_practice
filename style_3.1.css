@@ -1,0 +1,332 @@
+/* ===== БАЗОВЫЕ СТИЛИ ===== */
+
+body {
+
+margin: 0;
+
+padding: 40px;
+
+font-family: Arial, sans-serif;
+
+background: #f3f3f3;
+
+color: #000;
+}
+
+
+/* Тёмная тема */
+
+.dark-theme {
+
+background: #1e1e1e;
+
+color: white;
+}
+
+
+/* ===== ЗАГОЛОВОК ===== */
+
+h1 {
+
+text-align: center;
+
+margin-bottom: 20px;
+}
+
+
+/* ===== КНОПКА ТЕМЫ ===== */
+
+.theme-btn {
+
+display: block;
+
+margin: 0 auto 15px;
+
+padding: 8px 16px;
+
+border-radius: 10px;
+
+border: none;
+
+background: #6c63ff;
+
+color: white;
+
+cursor: pointer;
+}
+
+
+.theme-btn:hover {
+
+opacity: 0.9;
+
+
+}
+/* ===== СЧЁТЧИК ===== */
+
+.counter {
+
+text-align: center;
+
+margin-bottom: 15px;
+}
+
+
+/* ===== БАННЕР ОШИБКИ ===== */
+
+.banner {
+
+max-width: 500px;
+
+margin: 0 auto 15px;
+
+background: #ffe0e0;
+
+color: #900;
+
+padding: 10px;
+
+border-radius: 10px;
+
+text-align: center;
+}
+
+
+/* ===== СКРЫТИЕ ===== */
+
+.hidden {
+
+display: none !important;
+
+
+}
+/* ===== ФОРМА ===== */
+
+.add-form {
+
+max-width: 500px;
+
+margin: 0 auto 20px;
+
+background: white;
+
+padding: 20px;
+
+border-radius: 16px;
+
+box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+
+display: flex;
+
+flex-direction: column;
+
+gap: 10px;
+}
+
+
+.add-form input {
+
+padding: 10px;
+
+border-radius: 8px;
+
+border: 1px solid #ccc;
+}
+
+
+.add-form button {
+
+padding: 10px;
+
+border-radius: 10px;
+
+border: none;
+
+background: #6c63ff;
+
+color: white;
+
+cursor: pointer;
+}
+
+
+/* ===== КАТЕГОРИИ ===== */
+
+.categories {
+
+max-width: 900px;
+
+margin: 0 auto 20px;
+
+display: flex;
+
+gap: 10px;
+
+justify-content: center;
+
+flex-wrap: wrap;
+
+}
+
+.category-btn {
+
+padding: 6px 12px;
+
+border-radius: 10px;
+
+border: none;
+
+background: #ddd;
+
+cursor: pointer;
+}
+
+
+/* ===== ГАЛЕРЕЯ ===== */
+
+#gallery {
+
+max-width: 900px;
+
+margin: 0 auto;
+
+display: flex;
+
+gap: 20px;
+
+flex-wrap: wrap;
+
+justify-content: center;
+
+}
+
+/* ===== КАРТОЧКА ===== */
+
+.card {
+
+background: white;
+
+width: 260px;
+
+padding: 15px;
+
+border-radius: 16px;
+
+box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+
+text-align: center;
+
+cursor: pointer;
+
+transition: 0.3s;
+
+
+}
+.card:hover {
+
+transform: translateY(-5px);
+
+}
+
+.card img {
+
+width: 100%;
+
+height: 160px; /* фиксированная высота */
+
+object-fit: cover; /* корректное обрезание */
+
+border-radius: 12px;
+
+margin-bottom: 10px;
+}
+
+
+/* ===== МОДАЛЬНОЕ ОКНО ===== */
+
+.modal {
+
+position: fixed;
+
+inset: 0;
+
+background: rgba(0,0,0,0.6);
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+}
+
+/* ===== КОНТЕНТ МОДАЛКИ ===== */
+
+.modal-content {
+
+background: white;
+
+padding: 20px;
+
+border-radius: 16px;
+
+width: 300px;
+
+text-align: center;
+}
+
+
+.dark-theme .modal-content {
+
+background: #2a2a2a;
+
+color: white;
+}
+
+
+/* ===== ЗАКРЫТИЕ ===== */
+
+#closeModal {
+
+float: right;
+
+cursor: pointer;
+
+font-size: 20px;
+}
+
+/* ===== КНОПКИ НА КАРТОЧКЕ (добавлено, не ломая ваш стиль) ===== */
+
+.card-buttons {
+display: flex;
+gap: 10px;
+margin-top: 10px;
+}
+
+.delete-btn,
+.fav-btn {
+flex: 1;
+padding: 8px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+font-size: 13px;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.delete-btn {
+background: #ff6b6b;
+color: white;
+}
+
+.fav-btn {
+background: #ddd;
+color: #333;
+}
+
+.card.favorite .fav-btn {
+background: #ffd700;
+color: #000;
+}
+
